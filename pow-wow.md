@@ -1,15 +1,7 @@
 ---
 layout: page
-title: pow wow
-permalink: /pow-wow/
+title: paper trails
+permalink: /paper-trails/
 ---
 
-Welcome to **pow wow** — a space for short, accessible summaries of scientific papers.
-
-Each entry will focus on:
-- the main question  
-- what the authors did  
-- what they found  
-- why it matters  
-
-Over time, this will become a small library of paper summaries for students, early-career researchers, and anyone curious about biology.
+Welcome to **Paper Trails** — a space for short, accessible summaries of scientific papers. Over time, I hope this will become a small library of visual summaries of papers I have enjoyed reading!
