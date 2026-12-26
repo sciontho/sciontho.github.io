@@ -1,4 +1,3 @@
-
 ---
 layout: page
 title: Paper Trails
@@ -6,6 +5,8 @@ permalink: /paper-trails/
 ---
 
 Welcome to **Paper Trails** — a space for short, accessible summaries of scientific papers. Over time, I hope this will become a small library of visual summaries of papers I have enjoyed reading!
+
+---
 
 <div class="view-toggle">
   <button class="toggle-btn active" onclick="showPaperView('grid')">Grid view</button>
