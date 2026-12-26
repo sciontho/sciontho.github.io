@@ -1457,3 +1457,61 @@ footer a:hover {
   color: #4A4A4A;
   line-height: 1.4;
 }
+
+
+/* --- Paper Trails --- */
+
+.paper-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  margin-top: 10px;
+}
+
+.paper-card {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+  text-align: center;
+  margin: 0;
+}
+
+.paper-grid img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+
+.paper-card figcaption {
+  font-size: 0.9rem;
+  color: #4A4A4A;
+  line-height: 1.4;
+}
+
+.paper-scroll figure {
+  max-width: 850px;
+  margin: 20px auto 40px;
+  text-align: center;
+}
+
+.paper-scroll img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+.paper-scroll figcaption {
+  margin-top: 12px;
+  color: #4A4A4A;
+  font-size: 0.9rem;
+}
+
+.paper-reference {
+  font-size: 0.85rem;
+  color: #777777;
+  margin-top: 12px;
+}
+
