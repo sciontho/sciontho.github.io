@@ -37,6 +37,27 @@ sometimes serious, mostly silly, often somewhere in between.
     </figcaption>
   </figure>
 
+  <!-- Poem 3 -->
+  <figure class="poem-card">
+    <a href="/assets/img/in-verse/TheEvolutionOfAGI.png" target="_blank">
+      <img src="/assets/img/in-verse/TheEvolutionOfAGI.png"
+           alt="The Evolution of AGI — a science poem">
+    </a>
+    <figcaption>
+      <strong>The Evolution of AGI</strong>
+      <p>
+        Ludwig Wittgenstein’s school of thought holds that the meaning
+        of a word comes from its use, not simply from dictionary definitions.
+        In light of this, what does it mean for AI to “understand” language?
+        Inspired by <a href="https://sciwri.club/archives/13645"
+        target="_blank" rel="noopener noreferrer">this article</a>,
+        where Mahyar Salek explores why true artificial intelligence
+        will demand more than well-crafted sentences, requiring language
+        to be grounded in action, learning, and utility.
+      </p>
+    </figcaption>
+  </figure>
+  
 </div>
 
 <div id="scroll-view" markdown="1" style="display:none;">
@@ -58,6 +79,14 @@ The answer is yes—there are other stars with planets in orbit. But how did we 
 Inspired by <a href="https://sciwri.club/archives/13671" target="_blank" rel="noopener noreferrer">this article</a> by Moupiya Maji.
 
 </div>
+
+---
+
+## The Evolution of AGI
+
+![The Evolution of AGI](/assets/img/in-verse/TheEvolutionOfAGI.png){: .poem-full }
+
+Ludwig Wittgenstein’s school of thought holds that the meaning of a word comes from its use, not simply from dictionary definitions. In light of this, what does it mean for AI to “understand” language? Inspired by <a href="https://sciwri.club/archives/13645" target="_blank" rel="noopener noreferrer">this article</a>, where Mahyar Salek explores why true artificial intelligence will demand more than well-crafted sentences, requiring language to be grounded in action, learning, and utility.
 
 ---
 
