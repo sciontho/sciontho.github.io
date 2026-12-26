@@ -60,8 +60,8 @@ sometimes serious, mostly silly, often somewhere in between.
 
  <!-- The Zebra Finch -->
 <figure class="poem-card">
-  <a href="/assets/img/in-verse/ZebraFinch.webp" target="_blank">
-    <img src="/assets/img/in-verse/ZebraFinch.webp"
+  <a href="/assets/img/in-verse/ZebraFinch.png" target="_blank">
+    <img src="/assets/img/in-verse/ZebraFinch.png"
          alt="The Zebra Finch That Refused to Sing — a science poem">
   </a>
   <figcaption>
@@ -114,7 +114,7 @@ Ludwig Wittgenstein’s school of thought holds that the meaning of a word comes
 
 ## The Zebra Finch That Refused to Sing
 
-![The Zebra Finch That Refused to Sing](/assets/img/in-verse/ZebraFinch.webp){: .poem-full }
+![The Zebra Finch That Refused to Sing](/assets/img/in-verse/ZebraFinch.png){: .poem-full }
 
 Written for an on-campus journal club, this poem was inspired by <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10249437/" target="_blank" rel="noopener noreferrer">this paper</a> by Ben-Tov et al. (2023), which explores the neural circuits coordinating the male zebra finch's elaborate courtship display. It also features affectionate nods to Edgar Allan Poe’s *The Raven* and Steven Wilson’s *The Raven That Refused to Sing* — with a little avian angst thrown in for good measure.
 
