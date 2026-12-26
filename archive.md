@@ -7,6 +7,8 @@ permalink: /archive/
 A small collection of older work, posts and things I’ve shared elsewhere.
 
 ## Published elsewhere
+- **Spatial cues may be gone, but not forgotten** - My first preLight, where I cover some very cool work done by Chen _et al._
+  [Read here.](https://prelights.biologists.com/highlights/single-locus-chromatin-memory-enables-flexible-spatial-fate-specification-in-the-drosophila-visual-system/)
 
 - **Chromatin priming and Hunchback recruitment integrate spatial and temporal cues in Drosophila neuroblasts (2025)** — My first, first-author research paper, now out in eLife!
   [Read here.](https://elifesciences.org/reviewed-preprints/110150)
