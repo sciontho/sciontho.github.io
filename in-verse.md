@@ -1,6 +1,6 @@
 ---
 layout: page
-title: in-verse
+title: In verse
 permalink: /in-verse/
 ---
 
