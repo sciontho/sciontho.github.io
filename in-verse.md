@@ -18,6 +18,28 @@ sometimes serious, mostly silly, often somewhere in between.
 
 <div id="grid-view" class="poem-grid">
 
+   <!-- The Zebra Finch -->
+<figure class="poem-card">
+  <a href="/assets/img/in-verse/ZebraFinch.png" target="_blank">
+    <img src="/assets/img/in-verse/ZebraFinch.png"
+         alt="The Zebra Finch That Refused to Sing — a science poem">
+  </a>
+  <figcaption>
+    <strong>The Zebra Finch That Refused to Sing</strong>
+    <p>
+      Written for an on-campus journal club, this poem was inspired by
+      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10249437/"
+         target="_blank" rel="noopener noreferrer">this paper</a>
+      by Ben-Tov et al. (2023), which explores the neural circuits
+      coordinating the male zebra finch's elaborate courtship display.
+      It also features affectionate nods to Edgar Allan Poe’s
+      <em>The Raven</em> and Steven Wilson’s
+      <em>The Raven That Refused to Sing</em> — with a little
+      avian angst thrown in for good measure.
+    </p>
+  </figcaption>
+</figure>
+
   <!-- Poem 1 -->
   <figure class="poem-card">
     <img src="/assets/img/in-verse/AnouksFantasy.png" alt="Anouk's Fantasy – a science poem">
@@ -57,32 +79,20 @@ sometimes serious, mostly silly, often somewhere in between.
       </p>
     </figcaption>
   </figure>
-
- <!-- The Zebra Finch -->
-<figure class="poem-card">
-  <a href="/assets/img/in-verse/ZebraFinch.png" target="_blank">
-    <img src="/assets/img/in-verse/ZebraFinch.png"
-         alt="The Zebra Finch That Refused to Sing — a science poem">
-  </a>
-  <figcaption>
-    <strong>The Zebra Finch That Refused to Sing</strong>
-    <p>
-      Written for an on-campus journal club, this poem was inspired by
-      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10249437/"
-         target="_blank" rel="noopener noreferrer">this paper</a>
-      by Ben-Tov et al. (2023), which explores the neural circuits
-      coordinating the male zebra finch's elaborate courtship display.
-      It also features affectionate nods to Edgar Allan Poe’s
-      <em>The Raven</em> and Steven Wilson’s
-      <em>The Raven That Refused to Sing</em> — with a little
-      avian angst thrown in for good measure.
-    </p>
-  </figcaption>
-</figure>
   
 </div>
 
 <div id="scroll-view" markdown="1" style="display:none;">
+
+---
+
+## The Zebra Finch That Refused to Sing
+
+![The Zebra Finch That Refused to Sing](/assets/img/in-verse/ZebraFinch.png){: .poem-full }
+
+Written for an on-campus journal club, this poem was inspired by <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10249437/" target="_blank" rel="noopener noreferrer">this paper</a> by Ben-Tov et al. (2023), which explores the neural circuits coordinating the male zebra finch's elaborate courtship display. It also features affectionate nods to Edgar Allan Poe’s *The Raven* and Steven Wilson’s *The Raven That Refused to Sing* — with a little avian angst thrown in for good measure.
+
+---
 
 ## Why are some of us more drawn to the fantastic than others?
 
@@ -109,14 +119,6 @@ Inspired by <a href="https://sciwri.club/archives/13671" target="_blank" rel="no
 ![The Evolution of AGI](/assets/img/in-verse/TheEvolutionOfAGI.png){: .poem-full }
 
 Ludwig Wittgenstein’s school of thought holds that the meaning of a word comes from its use, not simply from dictionary definitions. In light of this, what does it mean for AI to “understand” language? Inspired by <a href="https://sciwri.club/archives/13645" target="_blank" rel="noopener noreferrer">this article</a>, where Mahyar Salek explores why true artificial intelligence will demand more than well-crafted sentences, requiring language to be grounded in action, learning, and utility.
-
----
-
-## The Zebra Finch That Refused to Sing
-
-![The Zebra Finch That Refused to Sing](/assets/img/in-verse/ZebraFinch.png){: .poem-full }
-
-Written for an on-campus journal club, this poem was inspired by <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10249437/" target="_blank" rel="noopener noreferrer">this paper</a> by Ben-Tov et al. (2023), which explores the neural circuits coordinating the male zebra finch's elaborate courtship display. It also features affectionate nods to Edgar Allan Poe’s *The Raven* and Steven Wilson’s *The Raven That Refused to Sing* — with a little avian angst thrown in for good measure.
 
 ---
 
