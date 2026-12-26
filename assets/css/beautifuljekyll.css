@@ -1334,10 +1334,11 @@ footer a:hover {
 }
 /* Make navbar more compact so items don't slide under the logo */
 
-/* shrink the logo */
-.navbar-brand img {
-  height: 30px !important;
-  width: 30px !important;
+/* Navbar logo */
+.navbar-custom .navbar-brand-logo img {
+  height: 42px !important;
+  width: auto !important;
+  object-fit: contain;
 }
 
 /* shrink navbar text and padding */
