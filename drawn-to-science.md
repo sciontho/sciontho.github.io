@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Drawn to Science
+title: Drawn to science
 permalink: /drawn-to-science/
 ---
 
