@@ -18,7 +18,7 @@ Welcome to **Paper Trails** — a space for short, accessible summaries of scien
   <figure class="paper-card">
     <a href="https://www.biorxiv.org/content/10.64898/2026.08.09.743789v2.full"
        target="_blank" rel="noopener noreferrer">
-      <img src="/assets/img/paper-trails/chen-et-al-2026.png"
+      <img src="/assets/paper-trails/chen-et-al-2026.png"
            alt="Visual summary of Chen et al. 2026">
     </a>
 
@@ -48,7 +48,7 @@ Welcome to **Paper Trails** — a space for short, accessible summaries of scien
   <figure>
     <a href="https://www.biorxiv.org/content/10.64898/2026.08.09.743789v2.full"
        target="_blank" rel="noopener noreferrer">
-      <img src="/assets/img/paper-trails/chen-et-al-2026.png"
+      <img src="/assets/paper-trails/chen-et-al-2026.png"
            alt="Visual summary of Chen et al. 2026">
     </a>
 
