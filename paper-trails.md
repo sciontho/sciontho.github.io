@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Paper Trails
+title: Paper trails
 permalink: /paper-trails/
 ---
 
