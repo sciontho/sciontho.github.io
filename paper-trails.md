@@ -8,8 +8,8 @@ permalink: /paper-trails/
 Welcome to **Paper Trails** — a space for short, accessible summaries of scientific papers. Over time, I hope this will become a small library of visual summaries of papers I have enjoyed reading!
 
 <div class="view-toggle">
-  <button onclick="showPaperView('grid')">Grid view</button>
-  <button onclick="showPaperView('scroll')">Scroll view</button>
+  <button class="toggle-btn active" onclick="showPaperView('grid')">Grid view</button>
+  <button class="toggle-btn" onclick="showPaperView('scroll')">Scroll view</button>
 </div>
 
 <!-- GRID VIEW -->
@@ -79,5 +79,12 @@ function showPaperView(view) {
 
   document.getElementById('paper-scroll').style.display =
     view === 'scroll' ? 'block' : 'none';
+
+  document.querySelectorAll('.view-toggle .toggle-btn').forEach(function(button) {
+    button.classList.toggle(
+      'active',
+      button.textContent.trim().toLowerCase() === view
+    );
+  });
 }
 </script>
