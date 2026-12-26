@@ -31,9 +31,8 @@ navbar-links:
 # --- Logo --- #
 ################
 
-# Use the logo as the clickable Home button in the navbar
-title-img: "/assets/img/ScionthoFinal.png"
-
+avatar: "/assets/img/ScionthoFinal.png"
+round-avatar: true
 
 #####################################
 # --- Footer social media links --- #
